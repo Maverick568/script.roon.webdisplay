@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Kodi Roon Kiosk Exit",
+  "version": "1.0.0",
+  "description": "Closes Chromium kiosk cleanly back to Kodi on Escape, Backspace, BrowserBack, or Q.",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}

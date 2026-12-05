@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="script.roon.webdisplay"
+       name="Roon Web Display"
+       version="1.2.1"
+       provider-name="Roon Kodi Native">
+    <requires>
+        <import addon="xbmc.python" version="3.0.1"/>
+    </requires>
+    <extension point="xbmc.python.script" library="default.py">
+        <provides>executable</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Roon Web Display in 1080p for Kodi (Direct Chromium Kiosk + Native Mode)</summary>
+        <summary lang="pl_PL">Roon Web Display w 1080p dla Kodi (Oryginalny ekran Kiosk + Tryb Natywny)</summary>
+        <description lang="en_GB">Displays Roon Web Display in Full HD 1080p from Kodi with two modes: (1) Direct Original Roon Web Display via borderless 1920x1080 Chromium Kiosk (tailored for moOde audio on Raspberry Pi 4, Linux, Windows, and macOS, with automatic SOOD Core discovery, Back/Esc remote exit, and RPi4 GBM-to-X11 handoff), and (2) Pure Native 1080p Kodi WindowXML renderer with artist backdrops, real audio waveforms, and synced LRC lyrics without a browser.</description>
+        <description lang="pl_PL">Wyświetla Roon Web Display w Full HD 1080p z poziomu Kodi w dwóch trybach: (1) Bezpośredni oryginalny ekran z Roon przez pełnoekranowe Chromium Kiosk 1920x1080 (dopasowane m.in. pod moOde audio na Raspberry Pi 4, Linux, Windows i macOS — z automatycznym wykrywaniem Roon Core SOOD, zamykaniem klawiszem Wstecz/Esc i automatycznym przełączaniem GBM/xinit na RPi4), oraz (2) Natywny renderer Kodi 1080p bez przeglądarki ze zdjęciami artysty, falą dźwiękową (waveform) i zsynchronizowanym tekstem (LRC).</description>
+        <platform>all</platform>
+        <license>MIT</license>
+        <assets>
+            <icon>resources/icon.png</icon>
+            <fanart>resources/fanart.png</fanart>
+        </assets>
+    </extension>
+</addon>

@@ -1,0 +1,367 @@
+# Kodi Media Center language file
+# Addon Name: Roon Web Display
+# Addon id: script.roon.webdisplay
+msgid ""
+msgstr ""
+"Project-Id-Version: script.roon.webdisplay\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en_GB\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "#32001"
+msgid "Connection"
+msgstr ""
+
+msgctxt "#32002"
+msgid "Configure how Kodi connects to your Roon Core."
+msgstr ""
+
+msgctxt "#32003"
+msgid "Roon Core"
+msgstr ""
+
+msgctxt "#32010"
+msgid "Auto-discover Roon Core (SOOD)"
+msgstr ""
+
+msgctxt "#32011"
+msgid "Automatically find Roon Core on the local network via UDP port 9003."
+msgstr ""
+
+msgctxt "#32012"
+msgid "Roon Core IP or Web Display URL"
+msgstr ""
+
+msgctxt "#32013"
+msgid "Optional manual IP address (e.g. 192.168.1.50) or full URL (e.g. http://192.168.1.50:9330/display/)."
+msgstr ""
+
+msgctxt "#32014"
+msgid "Roon Core Display Port"
+msgstr ""
+
+msgctxt "#32015"
+msgid "HTTP/WebSocket port of Roon Core (default 9330)."
+msgstr ""
+
+msgctxt "#32016"
+msgid "Display Name in Roon"
+msgstr ""
+
+msgctxt "#32017"
+msgid "Name shown under Roon -> Settings -> Displays."
+msgstr ""
+
+msgctxt "#32018"
+msgid "Auto-follow playing zone if none activated"
+msgstr ""
+
+msgctxt "#32019"
+msgid "Automatically display the first active playing zone if no zone was explicitly activated from Roon."
+msgstr ""
+
+msgctxt "#32020"
+msgid "Appearance (1080p)"
+msgstr ""
+
+msgctxt "#32021"
+msgid "Customize the native 1080p Roon Web Display layout."
+msgstr ""
+
+msgctxt "#32022"
+msgid "Display Layout"
+msgstr ""
+
+msgctxt "#32023"
+msgid "Theme"
+msgstr ""
+
+msgctxt "#32024"
+msgid "Choose between classic Roon frosted light footer or OLED-friendly dark footer."
+msgstr ""
+
+msgctxt "#32025"
+msgid "Roon Classic (Light Footer)"
+msgstr ""
+
+msgctxt "#32026"
+msgid "Dark / OLED"
+msgstr ""
+
+msgctxt "#32027"
+msgid "Metadata Lines"
+msgstr ""
+
+msgctxt "#32028"
+msgid "Show standard 2 lines (Title / Artist) or 3 lines (Title / Artist / Album)."
+msgstr ""
+
+msgctxt "#32029"
+msgid "Classic 2 Lines (Title & Artist)"
+msgstr ""
+
+msgctxt "#32030"
+msgid "Extended 3 Lines (Title, Artist & Album)"
+msgstr ""
+
+msgctxt "#32031"
+msgid "Show Artist Photo Backdrop"
+msgstr ""
+
+msgctxt "#32032"
+msgid "Display rotating high-resolution artist photos above the footer."
+msgstr ""
+
+msgctxt "#32033"
+msgid "Render Audio Waveform"
+msgstr ""
+
+msgctxt "#32034"
+msgid "Render native 1080p audio waveform instead of a flat progress bar when available."
+msgstr ""
+
+msgctxt "#32035"
+msgid "Enable Synced Lyrics by Default"
+msgstr ""
+
+msgctxt "#32036"
+msgid "Show synchronized LRC lyrics when available (can also be toggled from Roon or pressing Info)."
+msgstr ""
+
+msgctxt "#32037"
+msgid "Show Zone Name Badge"
+msgstr ""
+
+msgctxt "#32038"
+msgid "Display the active Roon zone name and playback status in the corner."
+msgstr ""
+
+msgctxt "#32039"
+msgid "Show Clock on Idle Screen"
+msgstr ""
+
+msgctxt "#32040"
+msgid "Display the current time while waiting for playback."
+msgstr ""
+
+msgctxt "#32041"
+msgid "Prevent Screensaver While Playing"
+msgstr ""
+
+msgctxt "#32042"
+msgid "Keep the TV awake while Roon is actively playing."
+msgstr ""
+
+msgctxt "#32043"
+msgid "Artist Photo Slideshow Interval (s)"
+msgstr ""
+
+msgctxt "#32044"
+msgid "Seconds between artist photo transitions (Roon default is 23s)."
+msgstr ""
+
+msgctxt "#32050"
+msgid "Display Mode"
+msgstr ""
+
+msgctxt "#32051"
+msgid "Choose between launching the exact original Roon Web Display page in Chromium Kiosk 1080p or the pure native Kodi 1080p renderer."
+msgstr ""
+
+msgctxt "#32052"
+msgid "Original Roon Page (Chromium Kiosk 1080p)"
+msgstr ""
+
+msgctxt "#32053"
+msgid "Native Kodi UI (WindowXML 1080p, no browser)"
+msgstr ""
+
+msgctxt "#32054"
+msgid "Chromium Kiosk (RPi4 moOde / Linux / Desktop)"
+msgstr ""
+
+msgctxt "#32055"
+msgid "Browser Executable Path (optional)"
+msgstr ""
+
+msgctxt "#32056"
+msgid "Leave empty to auto-detect Chromium, Chrome, or Edge."
+msgstr ""
+
+msgctxt "#32057"
+msgid "RPi4 GBM Mode: Handoff to X11/xinit & Relaunch Kodi"
+msgstr ""
+
+msgctxt "#32058"
+msgid "If Kodi runs in standalone GBM/DRM mode without X11 (e.g. moOde RPi4), temporarily quit Kodi to launch 1080p Chromium via xinit and automatically restart Kodi when pressing Esc/Back."
+msgstr ""
+
+msgctxt "#32059"
+msgid "Kodi Relaunch Command (GBM Handoff)"
+msgstr ""
+
+msgctxt "#32060"
+msgid "Command executed after closing Chromium in RPi4 GBM mode (default: kodi-standalone)."
+msgstr ""
+
+msgctxt "#32061"
+msgid "Extra Chromium Flags (optional)"
+msgstr ""
+
+msgctxt "#32062"
+msgid "Additional command-line arguments passed to Chromium (e.g. --disable-gpu)."
+msgstr ""
+
+msgctxt "#32100"
+msgid "Searching for Roon Core..."
+msgstr ""
+
+msgctxt "#32101"
+msgid "Connecting to Roon Core ({0}:{1})..."
+msgstr ""
+
+msgctxt "#32102"
+msgid "Connected to {0}"
+msgstr ""
+
+msgctxt "#32103"
+msgid "Activate '{0}' in Roon -> Displays, or press OK to select a zone"
+msgstr ""
+
+msgctxt "#32104"
+msgid "No Roon Core found. Press OK to open Settings and enter your Core IP."
+msgstr ""
+
+msgctxt "#32105"
+msgid "Disconnected from Roon Core. Reconnecting..."
+msgstr ""
+
+msgctxt "#32106"
+msgid "Nothing playing on {0}"
+msgstr ""
+
+msgctxt "#32107"
+msgid "Paused"
+msgstr ""
+
+msgctxt "#32108"
+msgid "Playing"
+msgstr ""
+
+msgctxt "#32109"
+msgid "Loading"
+msgstr ""
+
+msgctxt "#32110"
+msgid "Stopped"
+msgstr ""
+
+msgctxt "#32120"
+msgid "Roon Web Display - Menu"
+msgstr ""
+
+msgctxt "#32121"
+msgid "Select Roon Zone"
+msgstr ""
+
+msgctxt "#32122"
+msgid "Toggle Synced Lyrics"
+msgstr ""
+
+msgctxt "#32123"
+msgid "Switch Theme (Classic / Dark)"
+msgstr ""
+
+msgctxt "#32124"
+msgid "Switch Layout (2 Lines / 3 Lines)"
+msgstr ""
+
+msgctxt "#32125"
+msgid "Toggle Artist Photo Backdrop"
+msgstr ""
+
+msgctxt "#32126"
+msgid "Play / Pause"
+msgstr ""
+
+msgctxt "#32127"
+msgid "Next Track"
+msgstr ""
+
+msgctxt "#32128"
+msgid "Previous Track"
+msgstr ""
+
+msgctxt "#32129"
+msgid "Reconnect to Roon Core"
+msgstr ""
+
+msgctxt "#32130"
+msgid "Add-on Settings"
+msgstr ""
+
+msgctxt "#32131"
+msgid "Exit Roon Web Display"
+msgstr ""
+
+msgctxt "#32132"
+msgid "No active Roon zones available"
+msgstr ""
+
+msgctxt "#32133"
+msgid "Auto-follow playing zone"
+msgstr ""
+
+msgctxt "#32134"
+msgid "Lyrics: ON"
+msgstr ""
+
+msgctxt "#32135"
+msgid "Lyrics: OFF"
+msgstr ""
+
+msgctxt "#32136"
+msgid "OK: Menu  |  Up/Down: Zones  |  Info: Lyrics  |  Back: Exit"
+msgstr ""
+
+msgctxt "#32140"
+msgid "Open Original Roon Page (Chromium Kiosk 1080p)"
+msgstr ""
+
+msgctxt "#32141"
+msgid "Roon Core not found automatically."
+msgstr ""
+
+msgctxt "#32142"
+msgid "Open Settings (enter IP / URL)"
+msgstr ""
+
+msgctxt "#32143"
+msgid "Start Native Kodi 1080p Mode"
+msgstr ""
+
+msgctxt "#32144"
+msgid "Chromium browser was not found on this device. Switch to Native Kodi 1080p Mode?"
+msgstr ""
+
+msgctxt "#32145"
+msgid "Kodi is running in GBM mode without X11/xinit available. Switch to Native Kodi 1080p Mode?"
+msgstr ""
+
+msgctxt "#32146"
+msgid "Launching Roon Web Display (1080p)..."
+msgstr ""
+
+msgctxt "#32148"
+msgid "Linux Chromium account"
+msgstr ""
+
+msgctxt "#32149"
+msgid "When Kodi runs as root, leave blank to use the owner of its HOME directory or enter a local non-root username."
+msgstr ""
+
+msgctxt "#32147"
+msgid "Cancel"
+msgstr ""
